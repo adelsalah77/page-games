@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Reviews</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/master.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+          <a class="navbar-brand" href="#">Game Reviews</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="mmorpg">MMORPG</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="shooter">Shooter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="sailing">Sailing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="permadeath"
+                  >Permadeath</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="superhero"
+                  >Superhero</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" data-category="pixel">Pixel</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="games-section" class="container mt-5">
+      <div id="games-container" class="row g-4"></div>
+    </main>
+
+    <section id="details-section" class="hidden">
+      <span id="close-details" class="btn-close btn-close-white"></span>
+      <div id="details-container" class="p-3"></div>
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/master.js"></script>
+  </body>
+</html>
